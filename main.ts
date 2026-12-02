@@ -5,7 +5,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const ENTRY =
-  "You named me after your grandmother. She survived a war; I can't survive your watering schedule.";
+  "I survived your vacation, your breakup, and your sourdough phase. The watering can is what killed me.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", ENTRY, "utf8");
